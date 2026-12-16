@@ -1,0 +1,19 @@
+apiVersion : apps/v1
+kind: Deployment
+metadata:
+  name: prakashrajdemogit 
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: prakashrajdemogit
+  template:
+    metadata:
+      labels:
+        app: prakashrajdemogit 
+    spec:
+      containers:
+        - name: prakashrajdemogit 
+          image: offinregistry.azurecr.io/prakashrajdemogit
+          ports:
+          - containerPort: 8080
